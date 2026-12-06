@@ -1,9 +1,21 @@
-# lymphocytic-gastritis
+# Lymphocytic Gastritis | Whole-Slide Pathology Teaching Case
 
+Explore this gastric biopsy case in a virtual microscope. The whole-slide teaching images include hematoxylin and eosin (H&E) and CD3, CD8 and CD20 immunohistochemistry. You can zoom into each stain or compare the images side by side.
 
+## Open the virtual slides
 
-**lymphocytic-gastritis for pathology atlas repositories**
+- [H&E whole-slide image](https://images.patolojiatlasi.com/lymphocytic-gastritis/HE.html)
+- [CD3](https://images.patolojiatlasi.com/lymphocytic-gastritis/CD3.html), [CD8](https://images.patolojiatlasi.com/lymphocytic-gastritis/CD8.html) and [CD20](https://images.patolojiatlasi.com/lymphocytic-gastritis/CD20.html) immunohistochemistry
+- [Compare stains side by side](https://images.patolojiatlasi.com/lymphocytic-gastritis/sidebyside.html)
+- [Browse the gastritis chapter in Histopathology Atlas](https://www.histopathologyatlas.com/gastritis.html)
 
+## Lenfositik gastrit | Sanal mikroskop olgusu
+
+Mide biyopsisinin [H&E kesitini](https://images.patolojiatlasi.com/lymphocytic-gastritis/HE.html) ve [CD3](https://images.patolojiatlasi.com/lymphocytic-gastritis/CD3.html), [CD8](https://images.patolojiatlasi.com/lymphocytic-gastritis/CD8.html), [CD20](https://images.patolojiatlasi.com/lymphocytic-gastritis/CD20.html) boyamalarını inceleyin. Kesitleri [yan yana açabilir](https://images.patolojiatlasi.com/lymphocytic-gastritis/sidebyside.html) veya [Patoloji Atlası'nın gastrit bölümüne](https://www.patolojiatlasi.com/gastrit.html) geçebilirsiniz.
+
+The HTML viewers use OpenSeadragon and Deep Zoom (.dzi) tiles. This case is for teaching and independent study.
+
+## Atlas source excerpts
 
 ```{r language lymphocytic-gastritis, echo=FALSE, include=TRUE}
 

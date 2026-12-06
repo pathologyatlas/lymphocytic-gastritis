@@ -1,3 +1,6 @@
+title: Lymphocytic Gastritis
+description: Virtual microscopy teaching case with H&E, CD3, CD8 and CD20 whole-slide images.
+lang: en
 remote_theme: pages-themes/cayman@v0.2.0
 plugins:
 - jekyll-remote-theme
